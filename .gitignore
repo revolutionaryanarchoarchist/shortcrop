@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# output you'd generate while using the tool from inside the repo
+workspace/
+cropped/
+shot_*.png
+ocr_*.txt

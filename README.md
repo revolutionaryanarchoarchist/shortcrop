@@ -78,7 +78,7 @@ If `~/.local/bin` isn't on your `PATH`, the installer tells you what to add to y
 | `q` | Quit (from the form) |
 | `Ctrl-C` | Abort a run in progress |
 
-**A typical run:** open the book or document in your reader, start `shotcrop`, choose **Run**, then switch to the reader window during the countdown. shotcrop does the rest and shows progress as it goes. When it finishes, press any key to return to the form.
+**A typical run:** open the book in taaghche web reader and run the script, set the number of shots to the number of pages. 
 
 The form needs a terminal about 24 rows tall.
 
